@@ -1,0 +1,3 @@
+Projeto desenvolvido em Matlab, na matéria de Processamento Digital de Sinais do Departamento de Computação e Automação da UFRN, ministrada pelo professor Luiz Felipe de Queiroz Silveira.
+
+O projeto consistia fazer uma gravação da sua voz, e a partir de um som de uma igreja dado previamente (Church Schellingwoude) fazer a convolução dos dois, resultado no gravação da voz com o eco gerado pela igreja.
